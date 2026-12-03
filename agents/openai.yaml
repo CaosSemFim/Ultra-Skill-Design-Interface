@@ -1,0 +1,14 @@
+interface:
+  display_name: Design de interfaces
+  short_description: Crie interfaces, defina a direção visual e avalie o uso.
+  default_prompt: Use $design-de-interfaces para redesenhar esta tela a partir da
+    tarefa principal e explicar como verificar a melhoria.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
